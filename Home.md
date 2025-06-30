@@ -5,7 +5,7 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 ## 📚 Documentation Index
 
 ### Getting Started
-- **[Overview](Overview.md)** - Introduction and quick start guide
+- **[Overview](https://github.com/ThiagoRech1997/ToneForge/wiki/Overview)** - Introduction and quick start guide
 - **[Features](Features.md)** - Complete feature list
 - **[Usage Guide](Usage-Guide.md)** - How to use the app effectively
 
