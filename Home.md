@@ -5,18 +5,18 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 ## 📚 Documentation Index
 
 ### Getting Started
-- **[Overview](overview.md)** - Introduction and quick start guide
-- **[Features](features.md)** - Complete feature list
-- **[Usage Guide](usage.md)** - How to use the app effectively
+- **[Overview](Overview.md)** - Introduction and quick start guide
+- **[Features](Features.md)** - Complete feature list
+- **[Usage Guide](Usage-Guide.md)** - How to use the app effectively
 
 ### Effects & Features
-- **[Effects](effects.md)** - Detailed information about each effect
-- **[Automation System](automation.md)** - Record and playback parameter changes
-- **[MIDI Learn](midi-learn.md)** - External MIDI controller integration
+- **[Effects](Effects.md)** - Detailed information about each effect
+- **[Automation System](Automation.md)** - Record and playback parameter changes
+- **[MIDI Learn](Midi-Learn.md)** - External MIDI controller integration
 
 ### Technical Information
-- **[Architecture](architecture.md)** - Technical architecture and file structure
-- **[Development](development.md)** - Setup, build, and contribution guidelines
+- **[Architecture](Architecture.md)** - Technical architecture and file structure
+- **[Development](Development.md)** - Setup, build, and contribution guidelines
 
 ## 🎸 What is ToneForge?
 
