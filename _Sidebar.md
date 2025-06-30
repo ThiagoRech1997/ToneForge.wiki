@@ -1,0 +1,22 @@
+# ToneForge Wiki
+
+## 🚀 Getting Started
+- [[Home|Home]]
+- [[Overview|Overview]]
+- [[Features|Features]]
+- [[Usage Guide|Usage Guide]]
+
+## 🎛️ Effects & Features
+- [[Effects|Effects]]
+- [[Automation System|Automation System]]
+- [[MIDI Learn|MIDI Learn]]
+
+## �� Technical
+- [[Architecture|Architecture]]
+- [[Development|Development]]
+
+---
+
+**Quick Links:**
+- [GitHub Repository](https://github.com/ThiagoRech1997/ToneForge)
+- [Issues](https://github.com/ThiagoRech1997/ToneForge/issues)
