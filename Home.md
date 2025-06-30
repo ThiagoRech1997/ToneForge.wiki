@@ -6,17 +6,17 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 
 ### Getting Started
 - **[Overview](https://github.com/ThiagoRech1997/ToneForge/wiki/Overview)** - Introduction and quick start guide
-- **[Features](Features.md)** - Complete feature list
-- **[Usage Guide](Usage-Guide.md)** - How to use the app effectively
+- **[Features](https://github.com/ThiagoRech1997/ToneForge/wiki/Features)** - Complete feature list
+- **[Usage Guide](https://github.com/ThiagoRech1997/ToneForge/wiki/Usage-Guide)** - How to use the app effectively
 
 ### Effects & Features
-- **[Effects](Effects.md)** - Detailed information about each effect
-- **[Automation System](Automation.md)** - Record and playback parameter changes
-- **[MIDI Learn](Midi-Learn.md)** - External MIDI controller integration
+- **[Effects](https://github.com/ThiagoRech1997/ToneForge/wiki/Effects)** - Detailed information about each effect
+- **[Automation System](https://github.com/ThiagoRech1997/ToneForge/wiki/Automation-System)** - Record and playback parameter changes
+- **[MIDI Learn](https://github.com/ThiagoRech1997/ToneForge/wiki/MIDI-Learn)** - External MIDI controller integration
 
 ### Technical Information
-- **[Architecture](Architecture.md)** - Technical architecture and file structure
-- **[Development](Development.md)** - Setup, build, and contribution guidelines
+- **[Architecture](https://github.com/ThiagoRech1997/ToneForge/wiki/Architecture)** - Technical architecture and file structure
+- **[Development](https://github.com/ThiagoRech1997/ToneForge/wiki/Development)** - Setup, build, and contribution guidelines
 
 ## 🎸 What is ToneForge?
 
