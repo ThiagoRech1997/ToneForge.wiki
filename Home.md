@@ -11,6 +11,8 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 
 ### Effects & Features
 - **[Effects](https://github.com/ThiagoRech1997/ToneForge/wiki/Effects)** - Detailed information about each effect
+- **[Looper](https://github.com/ThiagoRech1997/ToneForge/wiki/Looper)** - Advanced multi-track recording and playback system
+- **[Metronome](https://github.com/ThiagoRech1997/ToneForge/wiki/Metronome)** - Professional timing tool with visual feedback
 - **[Automation System](https://github.com/ThiagoRech1997/ToneForge/wiki/Automation-System)** - Record and playback parameter changes
 - **[MIDI Learn](https://github.com/ThiagoRech1997/ToneForge/wiki/MIDI-Learn)** - External MIDI controller integration
 
@@ -39,6 +41,8 @@ ToneForge is a digital multi-effects pedalboard for Android, featuring real-time
 
 - **Real-time audio processing** with low latency
 - **Multiple effects**: Gain, distortion, delay, reverb, chorus, flanger, phaser, EQ, compressor
+- **Advanced Looper**: Multi-track recording with effects, slicing, quantization, and MIDI control
+- **Professional Metronome**: Precise timing with visual feedback, time signatures, and BPM control
 - **Preset system** with favorites and export/import
 - **Customizable effect order** via drag-and-drop
 - **Real-time tuner** with pitch detection
@@ -49,9 +53,9 @@ ToneForge is a digital multi-effects pedalboard for Android, featuring real-time
 
 ## 🔗 External Links
 
-- **[GitHub Repository](https://github.com/your-username/ToneForge)**
-- **[Issues & Bug Reports](https://github.com/your-username/ToneForge/issues)**
-- **[Releases](https://github.com/your-username/ToneForge/releases)**
+- **[GitHub Repository](https://github.com/ThiagoRech1997/ToneForge)**
+- **[Issues & Bug Reports](https://github.com/ThiagoRech1997/ToneForge/issues)**
+- **[Releases](https://github.com/ThiagoRech1997/ToneForge/releases)**
 
 ---
 

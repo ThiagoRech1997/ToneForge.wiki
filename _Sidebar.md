@@ -8,10 +8,12 @@
 
 ## 🎛️ Effects & Features
 - [[Effects|Effects]]
+- [[Looper|Looper]]
+- [[Metronome|Metronome]]
 - [[Automation System|Automation System]]
 - [[MIDI Learn|MIDI Learn]]
 
-## �� Technical
+## 🔧 Technical
 - [[Architecture|Architecture]]
 - [[Development|Development]]
 
