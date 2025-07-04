@@ -16,6 +16,10 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 - **[Automation System](https://github.com/ThiagoRech1997/ToneForge/wiki/Automation-System)** - Record and playback parameter changes
 - **[MIDI Learn](https://github.com/ThiagoRech1997/ToneForge/wiki/MIDI-Learn)** - External MIDI controller integration
 
+### Learning & Practice
+- **[Advanced Techniques](https://github.com/ThiagoRech1997/ToneForge/wiki/Advanced-Techniques)** - Master advanced performance and sound design techniques
+- **[Practice Exercises](https://github.com/ThiagoRech1997/ToneForge/wiki/Practice-Exercises)** - Structured exercises for skill development
+
 ### Technical Information
 - **[Architecture](https://github.com/ThiagoRech1997/ToneForge/wiki/Architecture)** - Technical architecture and file structure
 - **[Development](https://github.com/ThiagoRech1997/ToneForge/wiki/Development)** - Setup, build, and contribution guidelines

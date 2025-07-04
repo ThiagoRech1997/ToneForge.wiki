@@ -13,6 +13,10 @@
 - [[Automation System|Automation System]]
 - [[MIDI Learn|MIDI Learn]]
 
+## 🎵 Learning & Practice
+- [[Advanced Techniques|Advanced Techniques]]
+- [[Practice Exercises|Practice Exercises]]
+
 ## 🔧 Technical
 - [[Architecture|Architecture]]
 - [[Development|Development]]
