@@ -19,6 +19,12 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 ### Learning & Practice
 - **[Advanced Techniques](https://github.com/ThiagoRech1997/ToneForge/wiki/Advanced-Techniques)** - Master advanced performance and sound design techniques
 - **[Practice Exercises](https://github.com/ThiagoRech1997/ToneForge/wiki/Practice-Exercises)** - Structured exercises for skill development
+- **[Interactive Learning System](https://github.com/ThiagoRech1997/ToneForge/wiki/Interactive-Learning)** - 🆕 Complete musical education platform
+
+### Advanced Features
+- **[Smart Presets](https://github.com/ThiagoRech1997/ToneForge/wiki/Smart-Presets)** - 🆕 AI-powered preset suggestions
+- **[Audio Analysis](https://github.com/ThiagoRech1997/ToneForge/wiki/Audio-Analysis)** - 🆕 Real-time spectrum and VU meter
+- **[Power Management](https://github.com/ThiagoRech1997/ToneForge/wiki/Power-Management)** - 🆕 Intelligent energy optimization
 
 ### Technical Information
 - **[Architecture](https://github.com/ThiagoRech1997/ToneForge/wiki/Architecture)** - Technical architecture and file structure
@@ -26,7 +32,7 @@ Welcome to the ToneForge documentation! This wiki contains comprehensive informa
 
 ## 🎸 What is ToneForge?
 
-ToneForge is a digital multi-effects pedalboard for Android, featuring real-time audio processing with native C++ code. Transform your Android device into a professional pedalboard with low latency, multiple effects, and advanced features like automation and MIDI control.
+ToneForge is a **complete digital music platform** for Android, featuring real-time audio processing with native C++ code. Transform your Android device into a professional pedalboard with low latency, multiple effects, and advanced features like automation, MIDI control, and **AI-powered learning**.
 
 ## 🚀 Quick Start
 
@@ -43,6 +49,7 @@ ToneForge is a digital multi-effects pedalboard for Android, featuring real-time
 
 ## 📖 Main Features
 
+### 🎛️ Core Audio Features
 - **Real-time audio processing** with low latency
 - **Multiple effects**: Gain, distortion, delay, reverb, chorus, flanger, phaser, EQ, compressor
 - **Advanced Looper**: Multi-track recording with effects, slicing, quantization, and MIDI control
@@ -55,6 +62,25 @@ ToneForge is a digital multi-effects pedalboard for Android, featuring real-time
 - **Background processing** with screen off
 - **Modern dark interface** with tooltips
 
+### 🧠 AI & Smart Features 🆕
+- **Smart Presets**: AI-powered preset suggestions based on musical style
+- **Audio Analysis**: Real-time spectrum analyzer and VU meter
+- **Style Detection**: Automatic detection of Rock, Jazz, Blues, Metal, and Acoustic styles
+- **Intelligent Learning**: System learns from your playing patterns
+
+### 🎓 Educational Platform 🆕
+- **Interactive Exercises**: 8 structured exercises from basic to advanced
+- **Theory Lessons**: Complete musical theory education
+- **Practice Sessions**: Guided practice with metronome and feedback
+- **Progress Tracking**: Level system with points and achievements
+- **Real-time Feedback**: Instant guidance and tips
+
+### ⚡ Performance & Power 🆕
+- **Smart Power Management**: Performance, Economy, and Normal modes
+- **Battery Optimization**: Intelligent oversampling control
+- **System Integration**: Wi-Fi and volume controls
+- **Status Monitoring**: Real-time system status indicators
+
 ## 🔗 External Links
 
 - **[GitHub Repository](https://github.com/ThiagoRech1997/ToneForge)**
@@ -63,4 +89,4 @@ ToneForge is a digital multi-effects pedalboard for Android, featuring real-time
 
 ---
 
-**ToneForge** - Turn your Android into a professional pedalboard! 🎸 
+**ToneForge** - Transform your Android into a professional music platform! 🎸✨ 

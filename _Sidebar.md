@@ -13,13 +13,24 @@
 - [[Automation System|Automation System]]
 - [[MIDI Learn|MIDI Learn]]
 
+## 🧠 Advanced Features 🆕
+- [[Smart Presets|Smart Presets]]
+- [[Audio Analysis|Audio Analysis]]
+- [[Power Management|Power Management]]
+
 ## 🎵 Learning & Practice
 - [[Advanced Techniques|Advanced Techniques]]
 - [[Practice Exercises|Practice Exercises]]
+- [[Interactive Learning|Interactive Learning]] 🆕
 
 ## 🔧 Technical
 - [[Architecture|Architecture]]
+- [[MVP Architecture|MVP Architecture]] 🆕
+- [[Testing Strategy|Testing Strategy]] 🆕
+- [[Layout Guidelines|Layout Guidelines]] 🆕
 - [[Development|Development]]
+- [[Refactoring Summary|Refactoring Summary]] 🆕
+- [[Documentation Updates|Documentation Updates]]
 
 ---
 

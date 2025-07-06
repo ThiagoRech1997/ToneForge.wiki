@@ -20,14 +20,25 @@ cd ToneForge
 
 ## Project Structure
 
-The project uses:
+### **🆕 Modern MVP Architecture**
+
+The project has been completely refactored to use:
+- **MVP Pattern**: Model-View-Presenter for clean architecture
+- **Repository Pattern**: Unified data access layer
+- **Navigation Controller**: Decoupled navigation system
+- **Responsive Layouts**: ConstraintLayout with adaptive dimensions
+- **Comprehensive Testing**: Unit, integration, and UI tests
+
+### **Technologies Used**
 - **Gradle**: Build system
 - **CMake**: Native code build
 - **JNI**: Java-C++ interface
 - **AudioRecord/AudioTrack**: Android audio API
-- **Fragments**: Multi-screen navigation
+- **Fragments**: Multi-screen navigation with MVP
 - **RecyclerView**: Drag-and-drop interface
 - **SharedPreferences**: Data persistence
+- **ConstraintLayout**: Modern responsive layouts
+- **Espresso/JUnit**: Testing framework
 
 ## Compatibility
 
@@ -36,6 +47,108 @@ The project uses:
 - **Sample rate**: 48kHz
 - **Format**: PCM Float 32-bit
 - **Channels**: Mono (input and output)
+
+## 🆕 **Development with MVP Architecture**
+
+### **Creating a New Fragment**
+
+Follow the MVP pattern established in the project:
+
+1. **Create the Contract**:
+```java
+public interface MyContract {
+    interface View extends BaseView {
+        void updateData(String data);
+        void showProgress();
+        void hideProgress();
+    }
+    
+    interface Presenter extends BasePresenter<View> {
+        void loadData();
+        void onUserAction();
+    }
+}
+```
+
+2. **Implement the Presenter**:
+```java
+public class MyPresenter implements MyContract.Presenter {
+    private WeakReference<MyContract.View> viewRef;
+    private AudioRepository audioRepository;
+    
+    public MyPresenter(Context context, AudioRepository repository) {
+        this.audioRepository = repository;
+    }
+    
+    @Override
+    public void loadData() {
+        ifViewAttached(view -> {
+            view.showProgress();
+            // Load data and update view
+            view.updateData("Loaded data");
+            view.hideProgress();
+        });
+    }
+}
+```
+
+3. **Create the Fragment**:
+```java
+public class MyFragment extends BaseFragment<MyContract.Presenter> 
+    implements MyContract.View {
+    
+    @Override
+    protected MyContract.Presenter createPresenter() {
+        return new MyPresenter(
+            requireContext(),
+            AudioRepository.getInstance(requireContext())
+        );
+    }
+    
+    @Override
+    public void updateData(String data) {
+        // Update UI with data
+    }
+}
+```
+
+### **Testing Your Components**
+
+Write comprehensive tests for your presenter:
+
+```java
+@Test
+public void testPresenter_loadData() {
+    // Arrange
+    MyPresenter presenter = new MyPresenter(context, mockRepository);
+    presenter.attachView(mockView);
+    
+    // Act
+    presenter.loadData();
+    
+    // Assert
+    verify(mockView).showProgress();
+    verify(mockView).updateData(anyString());
+    verify(mockView).hideProgress();
+}
+```
+
+### **Layout Guidelines**
+
+Follow responsive design principles:
+
+```xml
+<!-- Use responsive dimensions -->
+android:layout_margin="@dimen/margin_medium"
+android:textSize="@dimen/text_size_large"
+
+<!-- Use ConstraintLayout for complex layouts -->
+<androidx.constraintlayout.widget.ConstraintLayout>
+    <Button
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3" />
+</androidx.constraintlayout.widget.ConstraintLayout>
+```
 
 ## Troubleshooting
 
@@ -47,12 +160,28 @@ The project uses:
 4. **Effects not applying**: Restart audio
 5. **Presets not saving**: Check disk space
 6. **Order not persisting**: Restart app
+7. **🆕 MVP Navigation issues**: Check NavigationController initialization
+8. **🆕 Test failures**: Ensure all dependencies are mocked properly
 
 ### Logs
 
 Use `adb logcat` to see detailed logs:
 ```bash
 adb logcat | grep ToneForge
+```
+
+### Testing
+
+Run the test suite:
+```bash
+# Unit tests
+./gradlew testDebugUnitTest
+
+# UI tests  
+./gradlew connectedAndroidTest
+
+# Validation script
+./scripts/functional-validation.sh
 ```
 
 ## Roadmap
@@ -116,4 +245,12 @@ This project is open source. Feel free to contribute!
 
 ---
 
-See [Architecture](architecture.md) for technical details. 
+## 📚 **Related Documentation**
+
+For comprehensive information about the modern architecture:
+
+- **[MVP Architecture](MVP-Architecture.md)** - Complete guide to MVP implementation
+- **[Testing Strategy](Testing-Strategy.md)** - Testing approach and examples
+- **[Layout Guidelines](Layout-Guidelines.md)** - Responsive design standards
+- **[Refactoring Summary](Refactoring-Summary.md)** - Overview of all improvements
+- **[Architecture](Architecture.md)** - Technical architecture details 
